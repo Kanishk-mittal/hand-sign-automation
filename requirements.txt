@@ -1,0 +1,9 @@
+customtkinter
+opencv-python
+mediapipe
+pandas
+numpy
+xgboost
+scikit-learn
+joblib
+Pillow
