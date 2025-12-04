@@ -17,8 +17,8 @@ Follow these steps to get the project running on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/Kanishk-mittal/hand-sign-automation.git
+cd hand-sign-automation
 ```
 
 ### 2. Create a Virtual Environment
